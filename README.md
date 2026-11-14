@@ -166,23 +166,9 @@ O projeto dispõe de testes unitários e de integração para validação da reg
 python manage.py test
 ```
 
-## 5. Próximos incrementos (desenvolvimento diário)
-
-Conforme o Plano de Ação do PI, o projeto será evoluído em pequenos
-incrementos. Itens previstos para as próximas etapas:
-
-- [x] Testes automatizados (unitários e de integração);
-- [ ] Cadastro completo dos serviços socioassistenciais no banco de dados;
-- [ ] Página de detalhe de cada serviço + integração com mapa (API de geolocalização);
-- [ ] API REST (Django REST Framework) para consumo dos dados;
-- [ ] Autenticação completa da Área Restrita com permissões por perfil;
-- [ ] Revisão de acessibilidade (WCAG 2.1: contraste, `aria-label`, navegação por teclado);
-- [ ] Deploy em ambiente de nuvem;
-- [ ] (Opcional) Painel de análise de dados dos serviços cadastrados.
-
 ---
 
-## 6. Convenções de código
+## 5. Convenções de código
 
 - Nomes de classes, métodos e variáveis em português, para manter a
   consistência com o domínio do projeto (assistência social).
